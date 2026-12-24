@@ -1,17 +1,17 @@
 {
   "name": "aws-saa-practice",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "private": true,
   "type": "module",
   "scripts": {
     "build": "node scripts/build.mjs",
-    "dev": "node scripts/serve.mjs",
+    "start": "node server/server.mjs",
     "test": "node --test tests/*.test.mjs"
   },
   "engines": {
     "node": ">=22"
   },
-  "devDependencies": {
-    "fake-indexeddb": "6.2.8"
+  "dependencies": {
+    "pg": "^8.23.1"
   }
 }
